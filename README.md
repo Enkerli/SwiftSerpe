@@ -1,5 +1,7 @@
 # SwiftSerpe
 
+> **Status, December 2026: parked and archived.** SwiftSerpe tried UPI rhythm notation as a Swift AUv3, checked against music-suite's test vectors, with the parts not yet ported named as such. Serpe itself continues in [rhythm_pattern_explorer](https://github.com/Enkerli/rhythm_pattern_explorer). The Swift line (`enkerli-swift` and the plugins built on it) was written on 5 and 6 September 2026 and parked on 13 December 2026, while the suite's plugin work went on in its JUCE and DPF builds. The repository itself doesn't record why work stopped after September.
+
 An iOS/macOS **AUv3 MIDI processor** (`aumi Srpe`) that turns **UPI notation**
 into rhythm — Euclidean patterns, polygons, Barlow transforms, additive meters,
 Morse, and the numeric forms — and plays it as a trigger, a chord, or an
